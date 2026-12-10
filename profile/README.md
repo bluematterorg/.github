@@ -1,12 +1,12 @@
-# VisionX25
+# BlueMatter
 
-**Advancing AI Through Research, Open Data & Innovation**
+**Cooking What's Next.**
 
-VisionX25 is an independent open-source initiative based in Bogura, Bangladesh. We explore artificial intelligence, machine learning, and computer vision through practical projects, research experiments, and shared resources.
+BlueMatter is an independent open-source initiative based in Bogura, Bangladesh. We explore artificial intelligence, machine learning, and computer vision through practical projects, research experiments, and shared resources.
 
 ## Current project
 
-### [OpenDatasets](https://github.com/VisionX25/OpenDatasets)
+### [OpenDatasets](https://github.com/bluematterorg/OpenDatasets)
 
 An open-source catalog for discovering machine learning datasets, browsing categories, and inspecting structured metadata and source references.
 
@@ -17,7 +17,7 @@ An open-source catalog for discovering machine learning datasets, browsing categ
 
 Verification refers to metadata and cited sources. It does not guarantee the quality, labels, or suitability of the underlying datasets.
 
-[Explore the repository](https://github.com/VisionX25/OpenDatasets) · [Contribution guide](https://github.com/VisionX25/OpenDatasets/blob/main/CONTRIBUTING.md) · [Roadmap](https://github.com/VisionX25/OpenDatasets/blob/main/ROADMAP.md)
+[Explore the repository](https://github.com/bluematterorg/OpenDatasets) · [Contribution guide](https://github.com/bluematterorg/OpenDatasets/blob/main/CONTRIBUTING.md) · [Roadmap](https://github.com/bluematterorg/OpenDatasets/blob/main/ROADMAP.md)
 
 ## Focus
 
@@ -28,8 +28,8 @@ Verification refers to metadata and cited sources. It does not guarantee the qua
 
 ## Get involved
 
-Suggest a dataset, report inaccurate metadata, improve documentation, or contribute code through [OpenDatasets issues](https://github.com/VisionX25/OpenDatasets/issues). Research experiments and future projects will be shared as they become available.
+Suggest a dataset, report inaccurate metadata, improve documentation, or contribute code through [OpenDatasets issues](https://github.com/bluematterorg/OpenDatasets/issues). Research experiments and future projects will be shared as they become available.
 
 ## Follow our work
 
-[LinkedIn](https://www.linkedin.com/company/visionx25/) · [GitHub projects](https://github.com/orgs/VisionX25/repositories)
+[LinkedIn](https://www.linkedin.com/company/visionx25/) · [GitHub projects](https://github.com/orgs/bluematterorg/repositories)
